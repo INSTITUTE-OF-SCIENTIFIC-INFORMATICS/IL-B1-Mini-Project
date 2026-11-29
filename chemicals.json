@@ -48,10 +48,10 @@
     },
     {
       "id": 7,
-      "name": "Student 2 - Add your molecule here",
-      "smiles": "",
-      "formula": "",
-      "contributor": ""
+      "name": "Ascorbic acid",
+      "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O",
+      "formula": "C6H8O6",
+      "contributor": "Fathima-Afraah"
     },
     {
       "id": 8,
